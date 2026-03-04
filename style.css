@@ -1,0 +1,154 @@
+/* PAGE BACKGROUND */
+
+body {
+
+font-family: Arial, sans-serif;
+
+margin: 0;
+
+background-color: #d9d9d9; /* Light grey background */
+
+color: #333333;
+
+text-align: center;
+
+}
+
+
+
+/* HEADINGS */
+
+h1, h2, h3 {
+
+color: black;
+
+}
+
+
+
+/* HERO SECTION */
+
+.hero {
+
+padding: 80px 20px;
+
+background-color: #e6e6e6; /* Slightly lighter grey */
+
+}
+
+
+
+/* FEATURES SECTION */
+
+.features {
+
+display: flex;
+
+justify-content: space-around;
+
+padding: 50px 20px;
+
+background-color: #d0d0d0;
+
+}
+
+
+
+.feature {
+
+width: 30%;
+
+background-color: #f2f2f2;
+
+padding: 20px;
+
+border-radius: 10px;
+
+box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* CONTACT SECTION */
+
+.contact {
+
+padding: 60px 20px;
+
+background-color: #e6e6e6;
+
+}
+
+
+
+/* INPUT BOXES (DARK BLUE) */
+
+input, textarea {
+
+width: 80%;
+
+padding: 12px;
+
+margin: 10px;
+
+border: none;
+
+background-color: #00264d; /* Dark Blue */
+
+color: white;
+
+border-radius: 6px;
+
+}
+
+
+
+/* BUTTON */
+
+button {
+
+padding: 12px 20px;
+
+background-color: #00264d;
+
+color: white;
+
+border: none;
+
+cursor: pointer;
+
+border-radius: 6px;
+
+}
+
+
+button:hover {
+
+background-color: #001933;
+
+}
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+.features {
+
+flex-direction: column;
+
+align-items: center;
+
+}
+
+.feature {
+
+width: 80%;
+
+margin-bottom: 20px;
+
+}
+
+}
